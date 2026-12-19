@@ -1,0 +1,10 @@
+{
+  "id": "desheelabs-developer-toolkit-pro",
+  "name": "DesheeLabs Developer Toolkit Pro",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.7",
+  "description": "Manage code snippets, build Markdown notes and checklists, format JSON, generate UUIDs and passwords, and encode or decode Base64 locally.",
+  "author": "DesheeLabs",
+  "authorUrl": "https://www.desheelabs.in/",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,23 @@
+.dl-toolkit-modal{width:min(850px,96vw);max-width:96vw}
+.dl-toolkit{--dl-gap:12px;display:flex;flex-direction:column;gap:var(--dl-gap)}
+.dl-toolkit .dl-overview p{margin:0}
+.dl-toolkit .dl-muted{color:var(--text-muted);font-size:var(--font-ui-small);line-height:1.5;margin:4px 0}
+.dl-toolkit .dl-tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--background-modifier-border);padding-bottom:10px}
+.dl-toolkit .dl-tab{border-radius:7px;box-shadow:none;padding:7px 11px;height:auto;line-height:1.45}
+.dl-toolkit .dl-tab.is-active{background:var(--interactive-accent);color:var(--text-on-accent)}
+.dl-toolkit .dl-tool-body{display:flex;flex-direction:column;gap:12px;min-width:0}
+.dl-toolkit .dl-tool-card{border:1px solid var(--background-modifier-border);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--background-primary)}
+.dl-toolkit .dl-section-title{margin:0;color:var(--text-normal);font-size:var(--font-ui-large)}
+.dl-toolkit .dl-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.dl-toolkit .dl-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.dl-toolkit .dl-label{font-size:var(--font-ui-small);font-weight:600;color:var(--text-normal)}
+.dl-toolkit .dl-input,.dl-toolkit .dl-textarea{box-sizing:border-box;width:100%;min-width:0}
+.dl-toolkit .dl-textarea{resize:vertical;min-height:54px;font-family:var(--font-monospace);font-size:var(--font-ui-small);line-height:1.5;white-space:pre-wrap;padding:10px}
+.dl-toolkit .dl-textarea[readonly]{background:var(--background-secondary)}
+.dl-toolkit .dl-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dl-toolkit .dl-actions button{max-width:100%;height:auto;white-space:normal}
+.dl-toolkit .dl-status{font-size:var(--font-ui-small);color:var(--text-success);margin:0;overflow-wrap:anywhere}
+.dl-toolkit .dl-status.is-error{color:var(--text-error)}
+.dl-toolkit .dl-checks{display:flex;flex-wrap:wrap;gap:10px 17px}
+.dl-toolkit .dl-check{display:flex;gap:5px;align-items:center}
+@media(max-width:560px){.dl-toolkit .dl-fields{grid-template-columns:1fr}.dl-toolkit .dl-tool-card{padding:12px}}
